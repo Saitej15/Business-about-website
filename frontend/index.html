@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Telangana Refrigeration Company</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="./logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <div class="header-container">
+    <div class="logo-container">
+      <img src="./logo.png" alt="Telangana Refrigeration Company Logo" class="logo">
+    </div>
+    <div class="header-text">
+      <h1>Telangana Refrigeration Company</h1>
+      <p>Trusted Spare Parts Supplier</p>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h2>Refrigerator • Washing Machine • AC • Geyser</h2>
+    <p>Professional Spare Parts Support</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about-container">
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p>
+        Telangana Refrigeration Company is your trusted partner for genuine spare parts and exceptional service. 
+        With years of experience in the industry, we specialize in providing high-quality components for all major brands.
+      </p>
+      <div class="services-grid">
+        <div class="service-item">
+          <img src="./sleek-stainless-steel-french-door-refrigerator_632498-25861.avif" alt="Refrigerator Service">
+          <h3>Refrigerator Spares & service</h3>
+          <p>Professional repair and maintenance for all refrigerator brands and models</p>
+        </div>
+        <div class="service-item">
+          <img src="./washing-machine-isolated-transparent-background_191095-24280.avif" alt="Washing Machine Service">
+          <h3>Washing Machine Spares & service </h3>
+          <p>Expert repair and maintenance for all types of washing machines</p>
+        </div>
+        <div class="service-item">
+          <img src="./Air-conditioner-machine-on-transparent-background-PNG.png" alt="Air Conditioner Service">
+          <h3>Air Conditioner Spares & service</h3>
+          <p>Complete AC installation, repair, and maintenance services</p>
+        </div>
+        <div class="service-item">
+          <img src="./geyser-water-heating-storage-water-heater-electricity-time-consuming.jpg" alt="Geyser Service">
+          <h3>Geyser Spares & service</h3>
+          <p>Professional geyser installation, repair, and maintenance</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="branches">
+  <h2>Our Branches</h2>
+
+  <div class="branch">
+    <h3>Warangal</h3>
+    <p>D.No 11, 25-76, MGM Rd, Pochamma Maidan, Auto Nagar, Kothawada</p>
+    <p>📞 098494 77490</p>
+  </div>
+
+  <div class="branch">
+    <h3>Hanamkonda</h3>
+    <p>H.NO 7-1-122/4, Opp: New Bus Stand, Laxmipuram Colony, Brahmanwada, Hanamkonda, Warangal</p>
+  </div>
+</section>
+
+<a href="https://wa.me/919849477490" class="whatsapp">WhatsApp Us</a>
+
+<section id="contact" class="contact-section">
+  <div class="container">
+    <h2>Contact Us</h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <p>Have questions or need assistance? Reach out to us and our team will get back to you as soon as possible.</p>
+        
+        <div class="contact-method">
+          <i class="fas fa-phone"></i>
+          <div>
+            <h4>Call Us</h4>
+            <p>+91 98494 77490</p>
+          </div>
+        </div>
+        
+        <div class="contact-method">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <h4>Email Us</h4>
+            <p>telanganarefrigerationcompany@gmail.com</p>
+          </div>
+        </div>
+        
+        <div class="contact-method">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <h4>Visit Us</h4>
+            <p>D.No 11, 25-76, MGM Rd, Pochamma Maidan, Auto Nagar, Kothawada, Warangal</p>
+          </div>
+        </div>
+      </div>
+      
+      <form id="contactForm" class="contact-form">
+        <h3>Send us a Message</h3>
+        <div class="form-group">
+          <input type="text" id="name" name="name" required placeholder="Your Name">
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" name="email" required placeholder="Your Email">
+        </div>
+        <div class="form-group">
+          <input type="tel" id="phone" name="phone" required placeholder="Your Phone">
+        </div>
+        <div class="form-group">
+          <textarea id="message" name="message" rows="4" required placeholder="Your Message"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Service Request Modal -->
+<div id="serviceModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Request Service</h2>
+    <form id="serviceForm">
+      <div class="form-group">
+        <input type="text" id="serviceName" name="name" required placeholder="Your Name">
+      </div>
+      <div class="form-group">
+        <input type="email" id="serviceEmail" name="email" required placeholder="Your Email">
+      </div>
+      <div class="form-group">
+        <input type="tel" id="servicePhone" name="phone" required placeholder="Your Phone">
+      </div>
+      <div class="form-group">
+        <select id="serviceType" name="serviceType" required>
+          <option value="">Select Service Type</option>
+          <option value="Refrigerator">Refrigerator</option>
+          <option value="Washing Machine">Washing Machine</option>
+          <option value="Air Conditioner">Air Conditioner</option>
+          <option value="Geyser">Geyser</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <textarea id="serviceMessage" name="message" rows="4" placeholder="Please describe your issue"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Submit Request</button>
+    </form>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>Telangana Refrigeration</h3>
+      <p>Your trusted partner for all refrigeration and appliance needs in Telangana.</p>
+    </div>
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#branches">Branches</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h3>Business Hours</h3>
+      <p>Monday - Saturday: 9:00 AM - 8:00 PM</p>
+      <p>Sunday: 10:00 AM - 3:00 PM</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Telangana Refrigeration Company. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<!-- JavaScript -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
